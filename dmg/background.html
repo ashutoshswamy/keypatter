@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- The installer window. Finder draws the two icons and their names on top; positions are in settings.py. -->
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Park; src: url(../web/app/fonts/NationalPark.woff2); font-weight: 200 800; }
+  * { margin: 0; box-sizing: border-box; }
+  body { position: relative; width: 680px; height: 440px; overflow: hidden; background: radial-gradient(90% 80% at 50% 40%, #dd6a3f, #bd4a24 78%); color: #fff6ee; font-family: Park; text-align: center; }
+  h1 { position: absolute; top: 38px; width: 100%; font-size: 33px; font-weight: 700; letter-spacing: -0.03em; }
+  .key { position: absolute; left: 298px; top: 184px; width: 84px; height: 84px; padding: 5px; border-radius: 17px; background: #08090a; box-shadow: 0 1px 0 rgb(255 255 255 / 0.3); }
+  .key div { display: grid; place-items: center; height: 100%; border-radius: 12px; background: #1d1e21; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14), inset 0 -2px 0 rgb(0 0 0 / 0.5); }
+  p { position: absolute; bottom: 34px; left: 90px; right: 90px; font-size: 14px; font-weight: 600; line-height: 1.45; text-wrap: balance; }
+</style>
+<h1>Drag Keypatter onto Applications</h1>
+<div class="key"><div><svg width="28" height="28" viewBox="0 0 28 28"><path d="M7 4.5v19L23.5 14z" fill="#ff9a70" stroke="#ff9a70" stroke-width="3" stroke-linejoin="round"/></svg></div></div>
+<p>If macOS won&rsquo;t open it the first time, go to System Settings, then Privacy &amp; Security, and click Open Anyway.</p>

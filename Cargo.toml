@@ -1,0 +1,15 @@
+[package]
+name = "keypatter"
+version = "0.1.0"
+license = "MIT"
+description = "Mechanical keyboard sounds for macOS"
+edition = "2024"
+
+[dependencies]
+cpal = "0.18.2"
+objc2 = "0.6.5"
+objc2-app-kit = "0.3.2"
+objc2-core-foundation = "0.3.2"
+objc2-core-graphics = "0.3.2"
+objc2-foundation = "0.3.2"
+objc2-service-management = "0.3.2"
